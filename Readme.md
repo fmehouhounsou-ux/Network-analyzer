@@ -65,7 +65,7 @@ Ce projet m'a permis de pratiquer :
 
 1. **Cloner le dépôt :**
    ```bash
-   git clone <URL_DU_DEPOT>
+   git clone <https://github.com/fmehouhounsou-ux/Network-analyzer>
    ```
 
 2. **Accéder au dossier :**
